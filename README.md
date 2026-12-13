@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ferrari-header.png" width="100%" alt="GLM-5.3 Lavd TP=2 Qualification on RTX PRO 6000 Blackwell"></p>
+
 # GLM-5.3-Flash NVFP4 (QAD step 3500) — Lavd's 2-GPU recipe, independently qualified
 
 Independent qualification of **Lavd's TP2/DCP2 serving recipe** for
